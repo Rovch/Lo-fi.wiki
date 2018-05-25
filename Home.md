@@ -6,7 +6,7 @@ Welcome to the Lo-fi wiki!
 # Team Members (current)
 * [Wesley Jackson (full stack Dev.)](https://github.com/Rovch)
 
-#Estimated Time of Completion
+# Estimated Time of Completion
 * Three Months
 
 
